@@ -1,0 +1,3 @@
+school,type,date,eligibility_type,eligible_pref,eligible_municipalities,eligible_areas,notes
+東京都立九段中等教育学校,A区分,,custom,東京都,千代田区,center,千代田区在住を想定した区分条件。入試日・募集要項は未登録。
+東京都立九段中等教育学校,B区分,,custom,東京都,!千代田区,,"千代田区を除く東京都内居住を想定した区分条件。千代田区の除外判定を入試回ルールで併用する。入試日・募集要項は未登録。"

@@ -8,13 +8,13 @@
   <style>
     :root{color-scheme:dark;--bg:#0c1224;--panel:#151f38;--line:#334365;--gold:#ffd166;--cyan:#72e5e0;--text:#f4f7ff;--muted:#b4bfd8;--red:#ff7c91;--green:#86efac}
     *{box-sizing:border-box}
-    body{margin:0;background:radial-gradient(ellipse at top,#1b2a4b 0,#0c1224 55%);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}
+    body{margin:0;background:radial-gradient(ellipse at top,#1b2a4b 0,#0c1224 55%);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh;min-height:100svh;overflow-x:hidden;padding-bottom:env(safe-area-inset-bottom)}
     button,input,select{font:inherit}
     button{cursor:pointer;border:0;border-radius:12px;padding:11px 14px;font-weight:800;background:linear-gradient(135deg,#ffe29a,#ffbd45);color:#241b08;box-shadow:0 4px 0 #9e6922}
     button:disabled{cursor:not-allowed;opacity:.55}
     button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
     .secondary{background:#273656;color:var(--text);box-shadow:0 4px 0 #111a2d;border:1px solid #405277}
-    .wrap{max-width:1120px;margin:auto;padding:18px}
+    .wrap{width:100%;max-width:1120px;min-height:100svh;min-height:100dvh;margin:auto;padding:18px 18px calc(18px + env(safe-area-inset-bottom))}
     .top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}
     .brand{display:flex;align-items:center;gap:12px}.logo{width:46px;height:46px;display:grid;place-items:center;border-radius:14px;background:linear-gradient(135deg,#ffe29a,#ffb938);color:#2a210c;font-size:25px}
     .brand h1{font-size:clamp(20px,3vw,28px);margin:0}.brand p{margin:2px 0 0;color:var(--muted);font-size:12px}
@@ -30,6 +30,8 @@
     .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}.stat,.meter{background:#0b1428a8;border:1px solid #3d527a;border-radius:13px;padding:11px}.stat small,.meter small{display:block;color:var(--muted);font-size:11px}.stat strong,.meter strong{display:block;font-size:20px;margin-top:3px}
     .bar{height:8px;background:#080f20;border-radius:99px;overflow:hidden;margin-top:7px}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--cyan),#7da7ff);border-radius:99px}
     .meters{display:grid;grid-template-columns:1fr;gap:8px;margin:12px 0}
+    .meter{display:grid;grid-template-columns:minmax(56px,auto) minmax(0,1fr) minmax(64px,auto);align-items:center;gap:10px}
+    .meter .bar{margin-top:0}.meter strong{text-align:right;font-size:14px;margin:0}
     .meter{--meter-color:#ffd166}.meter[data-stat="stamina"]{--meter-color:#4ade80}.meter[data-stat="mental"]{--meter-color:#60a5fa}.meter[data-stat="confidence"]{--meter-color:#c084fc}
     .meter .bar i{background:var(--meter-color)}.meter.low strong{color:#ef4444}.meter.low .bar i{background:#ef4444}
     .event-card,.result{border:1px solid #53658a;border-radius:14px;background:linear-gradient(135deg,#1b2b49,#111a30);padding:14px;margin-top:12px}
@@ -37,6 +39,12 @@
     .event-choice,.school-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.event-choice button{flex:1;min-width:180px}
     .school-list{display:grid;gap:10px}.school{border:1px solid #344666;background:#101a30;border-radius:13px;padding:12px;display:grid;grid-template-columns:1fr minmax(210px,auto);gap:12px;align-items:center}
     .school h3{margin:0 0 5px;font-size:15px}.school p{margin:0;color:var(--muted);font-size:12px;line-height:1.6}
+    .school-main{min-width:0}.school-primary{display:flex;align-items:center;justify-content:space-between;gap:12px}.school-primary h3{font-size:16px;overflow-wrap:anywhere}
+    .school-assessment{display:flex;align-items:center;gap:8px;flex-shrink:0}.school-cutoff{font-size:24px;color:var(--gold);line-height:1}
+    .grade-badge{width:38px;height:38px;display:grid;place-items:center;border-radius:10px;border:2px solid currentColor;font-size:21px;font-weight:900;background:#172440}
+    .grade-a{color:#86efac}.grade-b{color:#72e5e0}.grade-c{color:#ffd166}.grade-d{color:#ffb86b}.grade-e{color:#ff7c91}
+    .school-points{margin:6px 0!important;font-size:11px!important;color:#dbe7ff!important;overflow-wrap:anywhere}
+    .school-meta{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:11px!important}.school-meta span+span:before{content:"· ";color:#7283a4}
     .tag{display:inline-block;border-radius:6px;padding:3px 7px;background:#293957;color:#dbe7ff;font-size:10px;margin:2px 4px 2px 0}.tag.gold{background:#493b22;color:#ffdf8d}
     .school-actions{margin:0;align-items:center}.school-actions select{min-width:120px;flex:1;border:1px solid #435579;border-radius:9px;padding:9px;background:#0e1830;color:var(--text)}.school-actions button{font-size:12px;padding:9px}
     .scoreline{display:flex;justify-content:space-between;gap:8px;padding:9px 0;border-bottom:1px solid #2b3b5a;font-size:13px}.scoreline:last-child{border:0}
@@ -46,7 +54,152 @@
     .badge{display:inline-block;padding:6px 10px;border-radius:999px;background:#3b3151;color:#f3d7ff;font-weight:800;font-size:12px}.hide{display:none!important}
     .toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#f5f7ff;color:#17213a;border-radius:12px;padding:12px 16px;font-weight:800;box-shadow:0 8px 30px #0005;z-index:5;max-width:90%;text-align:center}
     .footer{text-align:center;color:#7787a8;font-size:11px;padding:6px 0 18px}
-    @media(max-width:760px){.wrap{padding:12px}.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.school{grid-template-columns:1fr}.school-actions{align-items:stretch}.target-strip{grid-template-columns:1fr}.panel{padding:15px}}
+    .study-header{display:grid;grid-template-columns:1fr minmax(180px,auto);gap:10px;align-items:center;margin-bottom:10px}
+    .header-target{border:1px solid #42577d;background:#172440;border-radius:12px;padding:8px 12px;text-align:right;min-width:0}
+    .header-target small{display:block;color:var(--muted);font-size:11px}.header-target strong{font-size:18px;color:var(--gold);overflow-wrap:anywhere}
+    .progress-track{height:8px;background:#080f20;border-radius:99px;overflow:hidden;margin:6px 0 12px}.progress-track i{height:100%;display:block;background:linear-gradient(90deg,var(--cyan),#7da7ff)}
+    .chart-container{position:relative;width:100%;height:320px;min-height:280px}
+    .study-bottom-header{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+    #phase-study>.study-bottom .study-bottom-header h2{margin:0 0 0;font-size:15px}
+    .study-bottom-header button{flex:0 0 auto;padding:6px 10px;font-size:11px}
+    .latest-group-test{display:flex;flex-direction:column;justify-content:center;min-height:0;flex:1}
+    .latest-subject-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+    .latest-subject{min-width:0;padding:6px 4px;border:1px solid #344666;border-radius:9px;background:#101a30;text-align:center}
+    .latest-subject span{display:block;color:var(--muted);font-size:10px;white-space:nowrap}
+    .latest-subject strong{display:block;margin-top:2px;color:var(--gold);font-size:16px;line-height:1.2}
+    .latest-group-summary{display:flex;justify-content:center;gap:16px;margin-top:6px;color:var(--muted);font-size:11px}
+    .latest-group-summary b{color:var(--text)}
+    .chart-dialog{position:fixed;inset:0;width:min(1100px,calc(100vw - 32px));height:min(860px,calc(100dvh - 32px));max-width:none;max-height:none;margin:auto;padding:14px;border:1px solid #53658a;border-radius:16px;background:#111a30;color:var(--text);box-shadow:0 18px 70px #000b;overflow:hidden}
+    .chart-dialog[open]{display:flex;flex-direction:column}
+    .chart-dialog::backdrop{background:#07101bd9;backdrop-filter:blur(4px)}
+    .chart-dialog-header{display:flex;flex:0 0 auto;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px}
+    .chart-dialog-header h2{margin:0;font-size:18px}
+    .chart-dialog-header button{flex:0 0 auto;padding:7px 12px}
+    .chart-dialog-content{flex:1;min-height:0}
+    .chart-dialog-content .chart-container{height:100%;min-height:0}
+    .filter-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+    .session-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px;margin-top:8px}
+    .session-actions{display:flex;align-items:center;justify-content:flex-end}
+    .date-menu{display:flex;gap:8px;overflow-x:auto;padding:6px 2px 12px;scrollbar-width:thin}
+    .date-menu button{flex:0 0 auto;min-width:76px;padding:9px 11px}
+    .date-menu button.active{outline:2px solid var(--cyan);outline-offset:2px}
+    .date-menu button.selected::after{content:" ✓"}
+    .target-choice{display:flex;gap:6px;flex-wrap:wrap}
+    .muted-value{color:var(--muted)}
+    .exam-progress{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+    .exam-progress span{padding:5px 8px;border:1px solid #35496e;border-radius:8px;color:var(--muted);font-size:11px}
+    .exam-progress .active{color:#241b08;background:var(--gold);border-color:var(--gold);font-weight:800}
+    body:has(#phase-study:not(.hide)){height:100vh;height:100dvh;overflow:hidden}
+    .wrap:has(#phase-study:not(.hide)){height:100vh;height:100dvh;min-height:0;display:flex;flex-direction:column;padding:7px 12px calc(6px + env(safe-area-inset-bottom));overflow:hidden}
+    .wrap:has(#phase-study:not(.hide)) .top{flex:0 0 auto;flex-wrap:nowrap;gap:8px;margin-bottom:6px}
+    .wrap:has(#phase-study:not(.hide)) .brand{gap:7px;min-width:0}
+    .wrap:has(#phase-study:not(.hide)) .logo{width:36px;height:36px;flex:0 0 36px;font-size:20px}
+    .wrap:has(#phase-study:not(.hide)) .brand h1{font-size:20px}
+    .wrap:has(#phase-study:not(.hide)) .brand p{display:none}
+    .wrap:has(#phase-study:not(.hide)) .pill{max-width:48%;padding:5px 8px;font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .wrap:has(#phase-study:not(.hide)) .steps{flex:0 0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin:0 0 7px}
+    .wrap:has(#phase-study:not(.hide)) .step{padding:5px 4px;text-align:center;font-size:10px;white-space:nowrap}
+    #phase-study:not(.hide){flex:1;display:grid;grid-template-rows:minmax(0,1fr) minmax(160px,39%) auto;gap:7px;min-height:0;overflow:hidden}
+    #phase-study>.panel:first-child{display:flex;flex-direction:column;min-height:0;overflow:hidden;margin:0;padding:9px 12px}
+    #phase-study>.panel:first-child h2{flex:0 0 auto;margin:0 0 4px;font-size:16px}
+    #phase-study .study-header{flex:0 0 auto;grid-template-columns:minmax(0,1fr) minmax(130px,auto);gap:6px;margin:0 0 3px}
+    #phase-study .study-header .small{font-size:10px;line-height:1.3}
+    #phase-study .progress-track{height:5px;margin:3px 0 0}
+    #phase-study .header-target{padding:4px 8px;border-radius:8px}
+    #phase-study .header-target small{font-size:9px}
+    #phase-study .header-target strong{font-size:14px}
+    #phase-study #studyProfile{flex:0 0 auto;font-size:10px;line-height:1.2}
+    #phase-study #studyTargets{display:none}
+    #phase-study .stats{flex:0 0 auto;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:5px 0}
+    #phase-study .stat{padding:5px 7px;border-radius:8px}
+    #phase-study .stat small{font-size:9px;white-space:nowrap}
+    #phase-study .stat strong{font-size:14px;margin-top:1px}
+    #phase-study .meters{flex:0 0 auto;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:3px 0}
+    #phase-study .meter{grid-template-columns:minmax(0,1fr) auto;gap:2px 4px;padding:4px 6px;border-radius:8px}
+    #phase-study .meter small{font-size:9px;white-space:nowrap}
+    #phase-study .meter strong{font-size:10px}
+    #phase-study .meter .bar{grid-column:1/-1;height:5px}
+    #phase-study .event-card{flex:1 1 auto;min-height:0;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;margin-top:4px;padding:7px 9px;border-radius:10px}
+    #monthEvent button[onclick="saveTargetChoices()"]{position:sticky;bottom:0;z-index:2;width:100%;margin-top:auto;box-shadow:0 -8px 18px #111a30}
+    #phase-study .event-card h3{margin:0 0 3px;font-size:14px}
+    #phase-study .event-card p{margin:3px 0;font-size:11px;line-height:1.3}
+    #phase-study .event-choice{gap:5px;margin-top:5px}
+    #phase-study .event-choice button{min-width:0;padding:6px 7px;font-size:11px;line-height:1.2}
+    #phase-study>.grid{grid-template-columns:minmax(0,1fr);gap:7px;min-height:0;margin:0}
+    #phase-study>.grid>.panel{display:flex;flex-direction:column;min-width:0;min-height:0;overflow:hidden;padding:8px 10px}
+    #phase-study>.grid>.panel h2{flex:0 0 auto;margin:0 0 4px;font-size:14px}
+    #phase-study>.study-more{align-self:center;justify-self:start;margin:0;padding:4px 9px;border-radius:9px;font-size:11px}
+    #phase-study>.study-more>summary{cursor:pointer;line-height:1.4}
+    #phase-study>.study-more[open]{position:fixed;z-index:10;inset:50% auto auto 50%;width:min(1000px,calc(100vw - 20px));max-height:calc(100dvh - 20px);overflow:auto;transform:translate(-50%,-50%);padding:12px;background:#111a30;border-color:#53658a;box-shadow:0 16px 60px #000b}
+    #phase-study .study-more-content{display:grid;gap:10px;margin-top:10px}
+    #phase-study .study-more-content>.panel{margin:0;padding:12px}
+    body:has(#phase-study:not(.hide)) .footer{display:none}
+    @media(max-width:760px){
+      .wrap:has(#phase-study:not(.hide)){padding:5px 8px calc(5px + env(safe-area-inset-bottom))}
+      .wrap:has(#phase-study:not(.hide)) .top{gap:5px;margin-bottom:4px}
+      .wrap:has(#phase-study:not(.hide)) .logo{width:32px;height:32px;flex-basis:32px;font-size:18px}
+      .wrap:has(#phase-study:not(.hide)) .brand h1{font-size:17px}
+      .wrap:has(#phase-study:not(.hide)) .pill{max-width:46%;padding:4px 6px;font-size:9px}
+      .wrap:has(#phase-study:not(.hide)) .steps{gap:3px;margin-bottom:5px}
+      .wrap:has(#phase-study:not(.hide)) .step{padding:4px 2px;font-size:9px}
+      #phase-study:not(.hide){grid-template-rows:minmax(0,1fr) minmax(145px,39%) auto;gap:5px}
+      #phase-study>.panel:first-child{padding:7px 8px}
+      #phase-study>.panel:first-child h2{font-size:14px;margin-bottom:3px}
+      #phase-study .study-header{grid-template-columns:minmax(0,1fr) minmax(100px,auto);gap:4px}
+      #phase-study .header-target{max-width:125px;padding:3px 5px}
+      #phase-study .header-target strong{font-size:12px}
+      #phase-study .stats,#phase-study .meters{gap:3px}
+      #phase-study .stat{padding:4px 5px}
+      #phase-study .stat small{font-size:8px}
+      #phase-study .stat strong{font-size:12px}
+      #phase-study .meter{padding:3px 4px}
+      #phase-study .meter small{font-size:8px}
+      #phase-study .meter strong{font-size:9px}
+      #phase-study>.grid{grid-template-columns:minmax(0,1fr);gap:5px}
+      #phase-study>.grid>.panel{padding:6px}
+      #phase-study>.grid>.panel h2{font-size:11px;line-height:1.2}
+      .study-bottom-header{margin-bottom:5px}
+      #phase-study>.study-bottom .study-bottom-header h2{font-size:13px}
+      .study-bottom-header button{padding:5px 8px;font-size:10px}
+      .latest-subject-grid{gap:4px}
+      .latest-subject{padding:5px 2px}
+      .latest-subject span{font-size:9px}
+      .latest-subject strong{font-size:14px}
+      .latest-group-summary{margin-top:4px;font-size:10px}
+      #phase-study>.study-more{padding:3px 7px;font-size:10px}
+    }
+    @media(max-height:650px){
+      #phase-study:not(.hide){grid-template-rows:minmax(0,1fr) minmax(105px,28%) auto}
+      #phase-study>.panel:first-child{padding-top:5px;padding-bottom:5px}
+      #phase-study #studyProfile{display:none}
+      #phase-study .stats,#phase-study .meters{margin-top:2px;margin-bottom:2px}
+      #phase-study .event-card{padding:5px 7px}
+      #phase-study .event-card p{font-size:10px;line-height:1.2}
+      #phase-study .event-card p,#phase-study .event-card .notice{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+      #phase-study .event-card .notice{max-height:2.5em;padding:4px 6px;margin:3px 0}
+      #phase-study .event-choice button{padding:5px;font-size:10px}
+    }
+    @media(min-height:601px) and (max-height:650px){
+      #phase-study:not(.hide){grid-template-rows:minmax(0,1fr) minmax(120px,34%) auto}
+    }
+    @media(max-width:760px){
+      .wrap{padding:10px 10px calc(10px + env(safe-area-inset-bottom))}.grid{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .school{grid-template-columns:minmax(0,1fr);gap:8px}.school-actions{align-items:stretch}.target-strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .panel{padding:13px}.top{align-items:flex-start}.pill{white-space:normal;max-width:100%;overflow-wrap:anywhere}
+      .study-header{grid-template-columns:minmax(0,1fr) auto}.header-target{text-align:center;padding:7px;max-width:130px}
+      .header-target strong{font-size:16px}.chart-container{height:220px;min-height:200px}
+      .filter-grid{grid-template-columns:1fr}.school-list,.main-content{min-width:0}
+      .subject-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.route-item{grid-template-columns:28px minmax(0,1fr) auto}
+      .row>*{min-width:0}
+    }
+    @media(max-width:360px){.wrap{padding:8px}.panel{padding:10px}.target-strip{grid-template-columns:1fr}.study-header{grid-template-columns:minmax(0,1fr) auto}.header-target{max-width:108px}}
+    @media(max-width:760px){
+      .chart-dialog{width:calc(100vw - 12px);height:calc(100dvh - 16px);padding:10px;border-radius:12px}
+      .chart-dialog-header{margin-bottom:5px}
+      .chart-dialog-header h2{font-size:15px}
+      .chart-dialog-header button{padding:6px 10px;font-size:11px}
+      .chart-dialog-content .chart-container{min-height:0}
+    }
   </style>
   <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
   <script defer src="game.js"></script>
@@ -66,32 +219,63 @@
 
     <section id="phase-setup" class="panel">
       <h2><span>✦</span> 受験生プロフィール</h2>
-      <p class="small">名前と習い事を決めてゲームを開始すると性別が決まり、その性別で受験できる志望校を設定できます。小4・4月から小6・1月までの34か月を体験しましょう。</p>
-      <div class="grid">
-        <div>
-          <div class="field"><label for="playerName">プレイヤー名</label><input id="playerName" maxlength="18" autocomplete="nickname" placeholder="受験生"></div>
-          <div class="field"><label for="setupHobby">習い事（ゲーム開始後は変更できません）</label>
-            <select id="setupHobby">
-              <option value="none">なし</option><option value="swimming">水泳</option><option value="soccer">サッカー</option>
-              <option value="piano">ピアノ</option><option value="english">英会話</option><option value="calligraphy">習字</option>
-            </select>
-          </div>
-          <div id="setupGenderMessage" class="notice hide" role="status"></div>
-          <div id="setupTargetFields" class="hide">
-            <div class="field"><label for="setupFirstChoice">第一志望校</label><select id="setupFirstChoice" onchange="populateTargetChoices()"></select></div>
-            <div class="field"><label for="setupSecondChoice">第二志望校（任意）</label><select id="setupSecondChoice" onchange="populateTargetChoices()"></select></div>
-            <div class="field"><label for="setupThirdChoice">第三志望校（任意）</label><select id="setupThirdChoice" onchange="populateTargetChoices()"></select></div>
-          </div>
-          <button id="startGameButton" onclick="startGame()">ゲーム開始・性別を決定</button>
-          <p id="setupMessage" class="small" role="status"></p>
+      <div class="exam-progress" aria-label="ゲーム開始ステップ">
+        <span id="setupStepBadge1" class="active">STEP 1 名前</span>
+        <span id="setupStepBadge2">STEP 2 性別・出生地</span>
+        <span id="setupStepBadge3">STEP 3 第一志望校</span>
+      </div>
+      <div id="setupStep1">
+        <p class="small">ユーザー名を設定してゲームを開始します。</p>
+        <div class="field"><label for="playerName">ユーザー名</label><input id="playerName" maxlength="18" autocomplete="nickname" placeholder="受験生"></div>
+        <div class="field"><label for="setupHobby">習い事（ゲーム開始後は変更できません）</label>
+          <select id="setupHobby">
+            <option value="none">なし</option><option value="swimming">水泳</option><option value="soccer">サッカー</option>
+            <option value="piano">ピアノ</option><option value="english">英会話</option><option value="calligraphy">習字</option>
+          </select>
         </div>
-        <div class="notice">ゲーム中の偏差値・合格判定は、ゲーム内で生成する架空の数値です。学校名・入試回・偏差値は開発用サンプルであり、実際の募集要項や合格可能性を示しません。性別と学校区分が合わない場合は、受験可能な学校を選び直してください。</div>
+        <button type="button" onclick="goSetupStep(2)">ゲーム開始</button>
+        <button id="resumeGameButton" class="secondary hide" type="button" onclick="resumeSavedGame()">保存したゲームを再開</button>
+      </div>
+      <div id="setupStep2" class="hide">
+        <div id="setupGenderMessage" class="notice" role="status"></div>
+        <div class="row" style="margin-top:12px">
+          <button type="button" class="secondary" onclick="goSetupStep(1)">戻る</button>
+          <button type="button" onclick="goSetupStep(3)">次へ</button>
+        </div>
+      </div>
+      <div id="setupStep3" class="hide">
+        <div id="setupDataStatus" class="notice small"></div>
+        <div id="setupTargetFields">
+            <div class="row">
+              <div class="field"><label for="setupSchoolSearch">学校名検索</label><input id="setupSchoolSearch" oninput="renderSchools('setupSchoolList','setupSchoolSearch')" placeholder="学校名"></div>
+              <div class="field"><label for="setupPrefFilter">都道府県</label><select id="setupPrefFilter" onchange="renderSchools('setupSchoolList','setupSchoolSearch')"><option value="all">すべて</option><option>東京都</option><option>神奈川県</option><option>千葉県</option><option>埼玉県</option></select></div>
+              <div class="field"><label for="setupTypeFilter">学校区分</label><select id="setupTypeFilter" onchange="renderSchools('setupSchoolList','setupSchoolSearch')"><option value="all">すべて</option><option value="national">国立</option><option value="private">私立</option><option value="public">公立</option></select></div>
+            </div>
+            <details class="filter-panel"><summary>入試回を絞り込む</summary><div class="filter-grid">
+              <div class="field"><label for="setupProbabilityFilter">合格可能性</label><select id="setupProbabilityFilter" onchange="renderSchools('setupSchoolList','setupSchoolSearch')"><option value="all">すべて</option><option value="difficult">難しい</option><option value="target">狙い目</option><option value="safety">滑り止め</option><option value="provisional">暫定判定</option></select></div>
+              <div class="field"><label for="setupMethodFilter">受験方式</label><select id="setupMethodFilter" onchange="renderSchools('setupSchoolList','setupSchoolSearch')"><option value="all">すべて</option><option value="four">4科</option><option value="japanese_math">2科（国算）</option><option value="math_science">2科（算理）</option><option value="other">その他</option></select></div>
+              <div class="field"><label for="setupExamKindFilter">入試区分</label><select id="setupExamKindFilter" onchange="renderSchools('setupSchoolList','setupSchoolSearch')"><option value="all">すべて</option><option value="normal">通常入試</option><option value="aptitude">適性検査型</option></select></div>
+              <div class="field"><label for="setupDateFilter">入試日</label><select id="setupDateFilter" onchange="renderSchools('setupSchoolList','setupSchoolSearch')"><option value="all">すべて</option></select></div>
+              <div class="field"><label for="setupDistanceFilter">通学時間</label><select id="setupDistanceFilter" onchange="renderSchools('setupSchoolList','setupSchoolSearch')"><option value="all">すべて</option><option value="near">近い（30分以内）</option><option value="medium">やや近い（31～60分）</option><option value="far">遠い（61分以上）</option><option value="unknown">確認できません</option></select></div>
+              <div class="field"><label for="setupScoreMin">50％偏差値の範囲</label><div class="row"><input id="setupScoreMin" type="number" min="20" max="80" placeholder="下限" oninput="renderSchools('setupSchoolList','setupSchoolSearch')"><input id="setupScoreMax" type="number" min="20" max="80" placeholder="上限" oninput="renderSchools('setupSchoolList','setupSchoolSearch')"></div></div>
+            </div><button type="button" class="secondary" onclick="resetExamFilters('setup')">絞り込みをリセット</button></details>
+            <div id="setupSchoolList" class="school-list"></div>
+        </div>
+        <div class="row" style="margin-top:12px">
+          <button type="button" class="secondary" onclick="goSetupStep(2)">戻る</button>
+          <button id="startGameButton" type="button" onclick="startGame()">第一志望を確定して開始</button>
+        </div>
+        <p id="setupMessage" class="small" role="status"></p>
       </div>
     </section>
 
     <section id="phase-study" class="hide">
       <div class="panel">
         <h2><span>📚</span> 塾生活</h2>
+        <div class="study-header">
+          <div class="small"><b id="studyGradeMonth">小4・4月</b><span id="studyRemaining">　受験まで34か月</span><div class="progress-track"><i id="studyProgressBar" style="width:0%"></i></div></div>
+          <div id="headerTarget" class="header-target"><small>第一志望</small><strong>未設定</strong></div>
+        </div>
         <div id="studyProfile" class="small"></div>
         <div id="studyTargets" class="target-strip" aria-label="志望校判定"></div>
         <div class="stats">
@@ -101,45 +285,77 @@
           <div class="stat"><small>進行</small><strong id="monthProgress">0 / 34</strong></div>
         </div>
         <div class="meters">
-          <div class="meter" data-stat="motivation"><small>やる気</small><strong id="motivationValue">60 / 100</strong><div class="bar"><i id="motivationBar"></i></div></div>
-          <div class="meter" data-stat="stamina"><small>体力</small><strong id="staminaValue">70 / 100</strong><div class="bar"><i id="staminaBar"></i></div></div>
-          <div class="meter" data-stat="mental"><small>メンタル</small><strong id="mentalValue">65 / 100</strong><div class="bar"><i id="mentalBar"></i></div></div>
-          <div class="meter" data-stat="confidence"><small>自信</small><strong id="confidenceValue">50 / 100</strong><div class="bar"><i id="confidenceBar"></i></div></div>
+          <div class="meter" data-stat="motivation"><small>やる気</small><div class="bar"><i id="motivationBar"></i></div><strong id="motivationValue">60 / 100</strong></div>
+          <div class="meter" data-stat="stamina"><small>体力</small><div class="bar"><i id="staminaBar"></i></div><strong id="staminaValue">70 / 100</strong></div>
+          <div class="meter" data-stat="mental"><small>メンタル</small><div class="bar"><i id="mentalBar"></i></div><strong id="mentalValue">65 / 100</strong></div>
+          <div class="meter" data-stat="confidence"><small>自信</small><div class="bar"><i id="confidenceBar"></i></div><strong id="confidenceValue">50 / 100</strong></div>
         </div>
         <div id="monthEvent" class="event-card" aria-live="polite"></div>
         <div id="monthSummary"></div>
       </div>
-      <div class="grid">
+      <div class="grid study-bottom">
         <div class="panel">
-          <h2><span>📈</span> 偏差値の推移</h2>
-          <canvas id="deviationChart" aria-label="組分けテストの科目別偏差値推移"></canvas>
-        </div>
-        <div class="panel">
-          <h2><span>🧮</span> 最新の組分けテスト</h2>
-          <div id="latestGroupTest" class="notice small">学力は表示されません。組分けテストの結果をここに表示します。</div>
-          <div id="studyNotes" class="small" style="margin-top:10px"></div>
+          <div class="study-bottom-header">
+            <h2><span>🧮</span> 最新の組分けテスト</h2>
+            <button id="openDeviationChartButton" type="button" class="secondary" onclick="openDeviationChart()">偏差値グラフを見る</button>
+          </div>
+          <div id="latestGroupTest" class="latest-group-test" aria-live="polite">組分けテスト後に各科目の結果を表示します。</div>
         </div>
       </div>
-      <div class="panel">
-        <h2><span>🏫</span> 志望校の確認</h2>
-        <p class="small">最新偏差値と学校偏差値との差で判定します。学校区分とプレイヤーの性別が一致しない学校は表示されません。</p>
-        <div class="row">
-          <div class="field"><label for="studySchoolSearch">学校名で検索</label><input id="studySchoolSearch" oninput="renderSchools('studySchoolList','studySchoolSearch')" placeholder="学校名を入力"></div>
-          <div class="field"><label for="studyPrefFilter">都県</label><select id="studyPrefFilter" onchange="renderSchools('studySchoolList','studySchoolSearch')"><option value="all">すべて</option><option>東京</option><option>神奈川</option><option>千葉</option><option>埼玉</option></select></div>
-          <div class="field"><label for="studyCategoryFilter">学校カテゴリ</label><select id="studyCategoryFilter" onchange="renderSchools('studySchoolList','studySchoolSearch')"><option value="all">すべて</option><option>進学校</option><option>大学附属</option><option>国立</option><option>公立中高一貫</option></select></div>
+      <details id="studyMore" class="panel study-more">
+        <summary>志望校・学習記録を確認</summary>
+        <div class="study-more-content">
+          <div class="panel">
+            <h2><span>📚</span> 学習の目安</h2>
+            <div id="studyNotes" class="small" style="margin-top:10px"></div>
+          </div>
+          <div class="panel">
+            <h2><span>🏫</span> 志望校の確認</h2>
+            <p class="small">入試回ごとに志望順位を設定できます。性別・出生地による受験資格を満たさない入試回は表示されません。</p>
+            <div class="row">
+              <div class="field"><label for="studySchoolSearch">学校名で検索</label><input id="studySchoolSearch" oninput="renderSchools('studySchoolList','studySchoolSearch')" placeholder="学校名を入力"></div>
+              <div class="field"><label for="studyPrefFilter">都道府県</label><select id="studyPrefFilter" onchange="renderSchools('studySchoolList','studySchoolSearch')"><option value="all">すべて</option><option>東京都</option><option>神奈川県</option><option>千葉県</option><option>埼玉県</option></select></div>
+              <div class="field"><label for="studyTypeFilter">学校区分</label><select id="studyTypeFilter" onchange="renderSchools('studySchoolList','studySchoolSearch')"><option value="all">すべて</option><option value="national">国立</option><option value="private">私立</option><option value="public">公立</option></select></div>
+            </div>
+            <details class="filter-panel">
+              <summary>受験回を絞り込む</summary>
+              <div class="filter-grid">
+                <div class="field"><label for="studyProbabilityFilter">合格可能性</label><select id="studyProbabilityFilter" onchange="renderSchools('studySchoolList','studySchoolSearch')"><option value="all">すべて</option><option value="difficult">難しい</option><option value="target">狙い目</option><option value="safety">滑り止め</option><option value="provisional">暫定判定</option></select></div>
+                <div class="field"><label for="studyMethodFilter">受験方式</label><select id="studyMethodFilter" onchange="renderSchools('studySchoolList','studySchoolSearch')"><option value="all">すべて</option><option value="four">4科</option><option value="japanese_math">2科（国算）</option><option value="math_science">2科（算理）</option><option value="other">その他</option></select></div>
+                <div class="field"><label for="studyExamKindFilter">入試区分</label><select id="studyExamKindFilter" onchange="renderSchools('studySchoolList','studySchoolSearch')"><option value="all">すべて</option><option value="normal">通常入試</option><option value="aptitude">適性検査型</option></select></div>
+                <div class="field"><label for="studyDateFilter">入試日</label><select id="studyDateFilter" onchange="renderSchools('studySchoolList','studySchoolSearch')"><option value="all">すべて</option></select></div>
+                <div class="field"><label for="studyDistanceFilter">通学時間</label><select id="studyDistanceFilter" onchange="renderSchools('studySchoolList','studySchoolSearch')"><option value="all">すべて</option><option value="near">近い（30分以内）</option><option value="medium">やや近い（31～60分）</option><option value="far">遠い（61分以上）</option><option value="unknown">確認できません</option></select></div>
+                <div class="field"><label for="studyScoreMin">50％偏差値の範囲</label><div class="row"><input id="studyScoreMin" type="number" min="20" max="80" placeholder="下限" oninput="renderSchools('studySchoolList','studySchoolSearch')"><input id="studyScoreMax" type="number" min="20" max="80" placeholder="上限" oninput="renderSchools('studySchoolList','studySchoolSearch')"></div></div>
+              </div>
+              <button type="button" class="secondary" onclick="resetExamFilters('study')">絞り込みをリセット</button>
+            </details>
+            <div id="studySchoolList" class="school-list"></div>
+          </div>
+          <div class="panel">
+            <h2><span>📝</span> 学習記録</h2>
+            <div id="testHistory" class="small">組分けテストは小4・4月から小6・7月まで自動で実施されます。</div>
+          </div>
         </div>
-        <div id="studySchoolList" class="school-list"></div>
-      </div>
-      <div class="panel">
-        <h2><span>📝</span> 学習記録</h2>
-        <div id="testHistory" class="small">組分けテストは小4・4月から小6・7月まで自動で実施されます。</div>
-      </div>
+      </details>
     </section>
+
+    <dialog id="deviationChartDialog" class="chart-dialog" aria-labelledby="deviationChartTitle">
+      <div class="chart-dialog-header">
+        <h2 id="deviationChartTitle"><span>📈</span> 偏差値の推移</h2>
+        <button id="closeDeviationChartButton" type="button" class="secondary" onclick="closeDeviationChart()">閉じる</button>
+      </div>
+      <div class="chart-dialog-content">
+        <div class="chart-container"><canvas id="deviationChart" aria-label="組分けテストの科目別偏差値推移"></canvas></div>
+      </div>
+    </dialog>
 
     <section id="phase-exam" class="hide">
       <div class="panel">
         <h2><span>⚔</span> 受験本番</h2>
         <div id="examProfile" class="notice"></div>
+        <div id="migrationNotice" class="notice hide" role="status"></div>
+        <div id="admissionProgress" class="exam-progress" aria-label="受験の進行状況"></div>
+        <div id="examSlotControls" class="notice"></div>
       </div>
       <div class="grid">
         <div class="panel">
@@ -147,9 +363,22 @@
           <p id="applicationInstructions" class="small">1月校を出願してください。同じ入試回の重複は登録できません。実施される入試回のみ選べます。</p>
           <div class="row">
             <div class="field"><label for="examSchoolSearch">学校名で検索</label><input id="examSchoolSearch" oninput="renderSchools('examSchoolList','examSchoolSearch')" placeholder="学校名を入力"></div>
-            <div class="field"><label for="examPrefFilter">都県</label><select id="examPrefFilter" onchange="renderSchools('examSchoolList','examSchoolSearch')"><option value="all">すべて</option><option>東京</option><option>神奈川</option><option>千葉</option><option>埼玉</option></select></div>
-            <div class="field"><label for="examCategoryFilter">学校カテゴリ</label><select id="examCategoryFilter" onchange="renderSchools('examSchoolList','examSchoolSearch')"><option value="all">すべて</option><option>進学校</option><option>大学附属</option><option>国立</option><option>公立中高一貫</option></select></div>
+            <div class="field"><label for="examPrefFilter">都道府県</label><select id="examPrefFilter" onchange="renderSchools('examSchoolList','examSchoolSearch')"><option value="all">すべて</option><option>東京都</option><option>神奈川県</option><option>千葉県</option><option>埼玉県</option></select></div>
+            <div class="field"><label for="examTypeFilter">学校区分</label><select id="examTypeFilter" onchange="renderSchools('examSchoolList','examSchoolSearch')"><option value="all">すべて</option><option value="national">国立</option><option value="private">私立</option><option value="public">公立</option></select></div>
           </div>
+          <details class="filter-panel">
+            <summary>入試回を絞り込む</summary>
+            <div class="filter-grid">
+              <div class="field"><label for="examProbabilityFilter">合格可能性</label><select id="examProbabilityFilter" onchange="renderSchools('examSchoolList','examSchoolSearch')"><option value="all">すべて</option><option value="difficult">難しい</option><option value="target">狙い目</option><option value="safety">滑り止め</option><option value="provisional">暫定判定</option></select></div>
+              <div class="field"><label for="examMethodFilter">受験方式</label><select id="examMethodFilter" onchange="renderSchools('examSchoolList','examSchoolSearch')"><option value="all">すべて</option><option value="four">4科</option><option value="japanese_math">2科（国算）</option><option value="math_science">2科（算理）</option><option value="other">その他</option></select></div>
+              <div class="field"><label for="examExamKindFilter">入試区分</label><select id="examExamKindFilter" onchange="renderSchools('examSchoolList','examSchoolSearch')"><option value="all">すべて</option><option value="normal">通常入試</option><option value="aptitude">適性検査型</option></select></div>
+              <div class="field"><label for="examDateFilter">入試日</label><select id="examDateFilter" onchange="renderSchools('examSchoolList','examSchoolSearch')"><option value="all">すべて</option></select></div>
+              <div class="field"><label for="examDistanceFilter">通学時間</label><select id="examDistanceFilter" onchange="renderSchools('examSchoolList','examSchoolSearch')"><option value="all">すべて</option><option value="near">近い（30分以内）</option><option value="medium">やや近い（31～60分）</option><option value="far">遠い（61分以上）</option><option value="unknown">確認できません</option></select></div>
+              <div class="field"><label for="examScoreMin">50％偏差値の範囲</label><div class="row"><input id="examScoreMin" type="number" min="20" max="80" placeholder="下限" oninput="renderSchools('examSchoolList','examSchoolSearch')"><input id="examScoreMax" type="number" min="20" max="80" placeholder="上限" oninput="renderSchools('examSchoolList','examSchoolSearch')"></div></div>
+            </div>
+            <button type="button" class="secondary" onclick="resetExamFilters('exam')">絞り込みをリセット</button>
+          </details>
+          <nav id="examDateMenu" class="date-menu" aria-label="2月の入試日程"></nav>
           <div id="examSchoolList" class="school-list"></div>
         </div>
         <div class="panel">
@@ -168,7 +397,7 @@
         <div class="row" style="margin-top:14px"><button onclick="resetGame()">新しい受験を始める</button></div>
       </div>
     </section>
-    <footer class="footer">受験クエスト · ゲーム内数値は開発用サンプルです。学校の公式情報・最新入試情報ではありません。</footer>
+    <footer class="footer">受験クエスト · 学校や入試に関する表示は参考情報です。最新の募集要項は各校の公式案内をご確認ください。</footer>
   </main>
   <div id="toast" class="toast hide" role="status"></div>
 </body>
