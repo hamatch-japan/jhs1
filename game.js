@@ -232,6 +232,7 @@ let csvNormalRecords = [];
 let csvAptitudeRecords = [];
 let csvAreaCount = 0;
 let csvLoadWarnings = [];
+let staticDataError = null;
 let staticDataLoaded = false;
 const AREA_ADJACENCY = {
   tokyo: {
@@ -366,11 +367,72 @@ function parseCsvText(text) {
       field += char;
     }
   }
+  if (quoted) throw new Error("unterminated quoted field");
   row.push(field);
   if (row.some(value => value.trim() !== "")) rows.push(row);
   if (!rows.length) return [];
-  const headers = rows.shift().map(header => header.replace(/^\ufeff/, "").trim());
+  const knownHeaders = [
+    "school", "type", "date", "PM", "math", "jpn", "sci", "soc", "border80", "border50",
+    "pref", "area", "gender", "aptitude1", "aptitude2", "aptitude3", "aptitude1_jpn_main",
+    "eligibility_type", "eligible_pref", "eligible_municipalities", "eligible_areas", "notes",
+    "municipality", "area_jp"
+  ];
+  const headers = rows.shift().map(header => {
+    const normalized = header.replace(/^\ufeff/, "").trim();
+    return knownHeaders.find(name => name.toLowerCase() === normalized.toLowerCase()) || normalized;
+  });
   return rows.map(values => Object.fromEntries(headers.map((header, index) => [header, (values[index] || "").trim()])));
+}
+
+function staticDataLoadError(stage, error) {
+  const details = error instanceof Error ? error.message : String(error);
+  const wrapped = new Error(`${stage}: ${details}`);
+  wrapped.name = "StaticDataLoadError";
+  wrapped.cause = error;
+  return wrapped;
+}
+
+async function fetchStaticResponse(path) {
+  let response;
+  try {
+    response = await fetch(path, { cache: "no-cache" });
+  } catch (error) {
+    throw staticDataLoadError(`fetch ${path}`, error);
+  }
+  if (!response.ok) {
+    throw new Error(`fetch ${path}: HTTP ${response.status} ${response.statusText} (${response.url})`);
+  }
+  return response;
+}
+
+async function parseStaticJson(response, path) {
+  try {
+    return await response.json();
+  } catch (error) {
+    throw staticDataLoadError(`parse JSON ${path}`, error);
+  }
+}
+
+async function parseStaticCsv(response, path, requiredHeaders) {
+  let text;
+  try {
+    text = await response.text();
+  } catch (error) {
+    throw staticDataLoadError(`read CSV ${path}`, error);
+  }
+  let records;
+  try {
+    records = parseCsvText(text);
+  } catch (error) {
+    throw staticDataLoadError(`parse CSV ${path}`, error);
+  }
+  if (!records.length) throw new Error(`parse CSV ${path}: no data records found`);
+  const headers = Object.keys(records[0]);
+  const missing = requiredHeaders.filter(header => !headers.includes(header));
+  if (missing.length) {
+    throw new Error(`validate CSV ${path}: missing columns ${missing.join(", ")}; received ${headers.join(", ")}`);
+  }
+  return records;
 }
 
 function decodeCsvDate(value) {
@@ -764,6 +826,7 @@ function integrateCsvSchools() {
 }
 
 async function loadStaticData() {
+  staticDataError = null;
   const [
     municipalityResponse,
     commuteResponse,
@@ -773,38 +836,55 @@ async function loadStaticData() {
     school100Response,
     tekiseiResponse
   ] = await Promise.all([
-    fetch(MUNICIPALITIES_URL),
-    fetch(COMMUTE_TIMES_URL),
-    fetch("data/schools.json"),
-    fetch("shutoken_school_eligibility.csv"),
-    fetch("shutoken_area_mapping.csv"),
-    fetch("shutoken_100_schools-v5.csv"),
-    fetch("shutoken_tekisei_schools-v4.csv")
+    fetchStaticResponse(MUNICIPALITIES_URL),
+    fetchStaticResponse(COMMUTE_TIMES_URL),
+    fetchStaticResponse("data/schools.json"),
+    fetchStaticResponse("shutoken_school_eligibility.csv"),
+    fetchStaticResponse("shutoken_area_mapping.csv"),
+    fetchStaticResponse("shutoken_100_schools-v5.csv"),
+    fetchStaticResponse("shutoken_tekisei_schools-v4.csv")
   ]);
-  if (!municipalityResponse.ok || !commuteResponse.ok || !schoolResponse.ok ||
-    !eligibilityResponse.ok || !areaResponse.ok || !school100Response.ok || !tekiseiResponse.ok) {
-    throw new Error("地域・通学データを読み込めませんでした。");
-  }
-  const municipalityDocument = await municipalityResponse.json();
-  const commuteData = await commuteResponse.json();
-  const schoolDocument = await schoolResponse.json();
-  schoolEligibilityRules = parseCsvText(await eligibilityResponse.text());
-  areaMappings = parseCsvText(await areaResponse.text());
-  csvNormalRecords = parseCsvText(await school100Response.text()).filter(record => record.school);
-  csvAptitudeRecords = parseCsvText(await tekiseiResponse.text()).filter(record => record.school);
+  const municipalityDocument = await parseStaticJson(municipalityResponse, MUNICIPALITIES_URL);
+  const commuteData = await parseStaticJson(commuteResponse, COMMUTE_TIMES_URL);
+  const schoolDocument = await parseStaticJson(schoolResponse, "data/schools.json");
+  schoolEligibilityRules = await parseStaticCsv(eligibilityResponse, "shutoken_school_eligibility.csv", [
+    "school", "type", "date", "eligibility_type", "eligible_pref", "eligible_municipalities", "eligible_areas", "notes"
+  ]);
+  areaMappings = await parseStaticCsv(areaResponse, "shutoken_area_mapping.csv", [
+    "pref", "municipality", "area", "area_jp"
+  ]);
+  csvNormalRecords = (await parseStaticCsv(school100Response, "shutoken_100_schools-v5.csv", [
+    "school", "type", "date", "PM", "math", "jpn", "sci", "soc", "border80", "border50", "pref", "area", "gender"
+  ])).filter(record => record.school);
+  csvAptitudeRecords = (await parseStaticCsv(tekiseiResponse, "shutoken_tekisei_schools-v4.csv", [
+    "school", "type", "date", "PM", "aptitude1", "aptitude2", "aptitude3", "border80", "border50",
+    "pref", "area", "gender", "aptitude1_jpn_main"
+  ])).filter(record => record.school);
   legacySchoolRecords = [...csvNormalRecords, ...csvAptitudeRecords];
   csvAreaCount = areaMappings.filter(record => record.pref && record.municipality && record.area).length;
-  if (!municipalityDocument.prefectures || typeof municipalityDocument.prefectures !== "object" ||
-    !commuteData || typeof commuteData !== "object" || Array.isArray(commuteData) ||
-    !Array.isArray(schoolDocument.schools)) {
-    throw new Error("地域・通学データの形式が正しくありません。");
+  if (!municipalityDocument || !municipalityDocument.prefectures ||
+    typeof municipalityDocument.prefectures !== "object" || Array.isArray(municipalityDocument.prefectures)) {
+    throw new Error(`validate ${MUNICIPALITIES_URL}: expected a prefectures object`);
+  }
+  if (!commuteData || typeof commuteData !== "object" || Array.isArray(commuteData)) {
+    throw new Error(`validate ${COMMUTE_TIMES_URL}: expected an object`);
+  }
+  if (!schoolDocument || !Array.isArray(schoolDocument.schools)) {
+    throw new Error("validate data/schools.json: expected a schools array");
+  }
+  const invalidSchool = schoolDocument.schools.find(record =>
+    !record || !Number.isFinite(Number(record.id)) || !record.name || !record.prefecture ||
+    !Array.isArray(record.examSessions)
+  );
+  if (invalidSchool) {
+    throw new Error(`validate data/schools.json: invalid school record (id=${invalidSchool.id ?? "missing"})`);
   }
   const municipalityPrefixes = {
     "東京都": "tokyo", "神奈川県": "kanagawa", "埼玉県": "saitama", "千葉県": "chiba"
   };
   municipalityData = Object.entries(municipalityDocument.prefectures).flatMap(([prefecture, names]) => {
     if (!Array.isArray(names) || !municipalityPrefixes[prefecture]) {
-      throw new Error(`市区町村データが不正です：${prefecture}`);
+      throw new Error(`validate ${MUNICIPALITIES_URL}: invalid prefecture data (${prefecture})`);
     }
     return names.map((municipality, index) => ({
       id: prefecture === "東京都" && municipality === "千代田区"
@@ -822,22 +902,31 @@ async function loadStaticData() {
     }));
   });
   commuteTimes = commuteData;
-  schools = schoolDocument.schools.map(record => ({
-    id: Number(record.id),
-    name: record.name,
-    pref: record.prefecture,
-    type: record.gender,
-    level: record.legacyLevel,
-    category: getSchoolCategory(record.name),
-    schoolType: record.schoolType,
-    eligibility: record.eligibility || { type: "custom", verified: false },
-    examSessions: record.examSessions.map(session => ({
-      ...session,
-      schoolId: Number(record.id),
-      source: session.source || session.sourceTest || null
-    }))
-  }));
-  const csvCounts = integrateCsvSchools();
+  try {
+    schools = schoolDocument.schools.map(record => ({
+      id: Number(record.id),
+      name: record.name,
+      pref: record.prefecture,
+      type: record.gender,
+      level: record.legacyLevel,
+      category: getSchoolCategory(record.name),
+      schoolType: record.schoolType,
+      eligibility: record.eligibility || { type: "custom", verified: false },
+      examSessions: record.examSessions.map(session => ({
+        ...session,
+        schoolId: Number(record.id),
+        source: session.source || session.sourceTest || null
+      }))
+    }));
+  } catch (error) {
+    throw staticDataLoadError("normalize data/schools.json records", error);
+  }
+  let csvCounts;
+  try {
+    csvCounts = integrateCsvSchools();
+  } catch (error) {
+    throw staticDataLoadError("integrate school CSV records", error);
+  }
   csvLoadWarnings = [];
   if (csvCounts.normal !== 354) csvLoadWarnings.push(`通常入試件数が仕様期待値354件と異なります：${csvCounts.normal}件`);
   if (csvCounts.aptitude !== 61) csvLoadWarnings.push(`適性検査型件数が仕様期待値61件と異なります：${csvCounts.aptitude}件`);
@@ -1348,8 +1437,9 @@ function updateSetupStepUI() {
     $(`setupStepBadge${number}`)?.classList.toggle("active", number === step);
   });
   if (step === 3) {
-    const countText = `データ件数：通常入試 ${csvNormalRecords.length}件 / 適性検査型 ${csvAptitudeRecords.length}件 / 出生地対応 ${csvAreaCount}件`;
-    $("setupDataStatus").textContent = csvLoadWarnings.length
+    $("setupDataStatus").textContent = staticDataError
+      ? `学校データ読み込みエラー：${staticDataError}`
+      : csvLoadWarnings.length
       ? "学校情報の一部を確認できません。条件を変えるか、少し時間をおいて再度お試しください。"
       : "受験条件に合う入試回を選んでください。";
   }
@@ -3147,9 +3237,10 @@ async function initializeGame() {
   try {
     await loadStaticData();
   } catch (error) {
-    console.error("静的データを読み込めませんでした。", error);
-    toast("学校情報を確認できませんでした。時間をおいて再度お試しください。");
-    $("setupMessage").textContent = "学校情報を確認できないため、ゲームを開始できません。ページを再読み込みしてください。";
+    staticDataError = error instanceof Error ? error.message : String(error);
+    console.error("静的データの読み込みに失敗しました。", { stage: "loadStaticData", detail: staticDataError }, error);
+    toast(`学校情報を読み込めませんでした：${staticDataError}`);
+    $("setupMessage").textContent = `学校情報の読み込みに失敗しました（${staticDataError}）。ページを再読み込みしてください。`;
   }
   validateSchoolExamSessions();
   updateSetupStepUI();
