@@ -245,6 +245,10 @@ const AREA_ADJACENCY = {
   saitama: { north: ["south"], south: ["north"] },
   chiba: { east: ["west", "south"], west: ["east", "south"], south: ["east", "west"] }
 };
+const CROSS_PREFECTURE_AREA_ADJACENCY = {
+  tokyo: { east: { chiba: ["west"] } },
+  chiba: { west: { tokyo: ["east"] } }
+};
 const THINKING_EVENTS = {
   aptitudeLesson: 5,
   puzzle: 3,
@@ -436,7 +440,10 @@ function matchesBirthplaceAndSchoolArea(school, session) {
     if (birthplaceArea.area === record.area) return true;
     return AREA_ADJACENCY.tokyo[birthplaceArea.area]?.includes(record.area) || false;
   }
-  if (birthplaceArea.prefCode !== schoolPrefCode) return false;
+  if (birthplaceArea.prefCode !== schoolPrefCode) {
+    return CROSS_PREFECTURE_AREA_ADJACENCY[birthplaceArea.prefCode]?.[birthplaceArea.area]?.[schoolPrefCode]
+      ?.includes(record.area) || false;
+  }
   if (birthplaceArea.area === record.area) return true;
   return AREA_ADJACENCY[birthplaceArea.prefCode]?.[birthplaceArea.area]?.includes(record.area) || false;
 }
@@ -1837,16 +1844,16 @@ function chooseMonthlyOption(choiceIndex) {
 
 function growSkills() {
   const juku = state.juku;
-  const growthRate = clamp(1 + (juku.motivation - 50) * 0.01 +
-    (juku.confidence - 50) * 0.01 + (juku.mental - 50) * 0.01 +
-    (juku.stamina - 50) * 0.002, 0.25, 1.8);
+  const growthRate = Math.max(0.65, Math.min(1.35, 1 + (juku.motivation - 50) * 0.004 +
+    (juku.confidence - 50) * 0.004 + (juku.mental - 50) * 0.004 +
+    (juku.stamina - 50) * 0.0015));
   subjects.forEach(subject => {
     const interviewBonus = juku.focusSubject === subject.key ? 0.04 : 0;
     const courseBonus = juku.specialFocus == null || juku.specialFocus === subject.key
       ? juku.specialFocusBonus * 0.02
       : 0;
     juku.skill[subject.key] = Math.min(80, juku.skill[subject.key] +
-      (0.3 * growthRate + interviewBonus + courseBonus) * juku.growthMultiplier * juku.learningEfficiency);
+      (0.25 * growthRate + interviewBonus + courseBonus) * juku.growthMultiplier * juku.learningEfficiency);
   });
 }
 
@@ -1931,17 +1938,20 @@ function getTeacherRecommendations() {
   const candidates = schools.filter(school => canAttendSchool(school)).flatMap(school =>
     school.examSessions.filter(session => canAttendExamSession(school, session)).map(session => {
       const commute = getCommuteInfo(school);
-      const deviation = currentDeviationForSession(session);
+      const sessionDeviation = currentDeviationForSession(session);
+      const deviation = Number.isFinite(sessionDeviation) ? sessionDeviation : getCurrentDeviation();
       const probability = passProbabilityForSession(deviation, {
         ...session, schoolType: school.schoolType, school
       });
       return { school, session, commute, probability };
-    }).filter(candidate => candidate.commute && candidate.commute.minutes <= 60 &&
-      Number.isFinite(candidate.probability))
+    }).filter(candidate => Number.isFinite(candidate.probability))
   );
-  return candidates.sort((left, right) =>
+  const nearbyCandidates = candidates.filter(candidate =>
+    candidate.commute && candidate.commute.minutes <= 60
+  );
+  return (nearbyCandidates.length ? nearbyCandidates : candidates).sort((left, right) =>
     Math.abs(left.probability - 60) - Math.abs(right.probability - 60) ||
-    left.commute.minutes - right.commute.minutes
+    (left.commute?.minutes ?? Infinity) - (right.commute?.minutes ?? Infinity)
   ).slice(0, 5);
 }
 
@@ -1949,13 +1959,21 @@ function renderTeacherRecommendationEvent() {
   const grade = state.recommendationGrade;
   const candidates = state.recommendationCandidates || [];
   const cards = candidates.map(({ school, session, commute, probability }) =>
-    `<article class="school"><div><h3>${escapeHtml(school.name)}</h3><p>${escapeHtml(school.pref)}・${escapeHtml(formatSessionLabel(session))}・${formatExamMethod(session)}</p><p class="small">合格可能性 ${probability.toFixed(1)}%・通学時間 ${commute.minutes}分（${commute.quality}）</p></div><div class="target-choice">${["first", "second", "third"].map(rank =>
+    `<article class="school"><div><h3>${escapeHtml(school.name)}</h3><p>${escapeHtml(school.pref)}・${escapeHtml(formatSessionLabel(session))}・${formatExamMethod(session)}</p><p class="small">合格可能性 ${probability.toFixed(1)}%・通学時間 ${commute ? `${commute.minutes}分（${commute.quality}）` : "未確認"}</p></div><div class="target-choice">${["first", "second", "third"].map(rank =>
       `<button type="button" class="secondary" onclick="setTargetChoice('${rank}',${school.id},'${escapeHtml(session.id)}')">${rank === "first" ? "第一" : rank === "second" ? "第二" : "第三"}志望候補に追加</button>`
     ).join("")}</div></article>`
   ).join("");
-  return `<h3>小${grade}・4月　先生からの志望校推薦</h3><p>出生地・性別・受験資格・確認済み通学時間・入試科目に対応する学力・確認済み偏差値を満たす候補だけを表示します。推薦校は選択した場合のみ志望校候補になり、受験校には登録されません。</p>${candidates.length
+  const hasNearbyCandidates = candidates.some(candidate =>
+    candidate.commute && candidate.commute.minutes <= 60
+  );
+  const guidance = !candidates.length
+    ? ""
+    : hasNearbyCandidates
+    ? "通学時間が確認できる候補を優先しています。"
+    : "通学時間が確認できる候補がないため、距離未確認・60分超の候補を参考表示します。通学時間をご確認ください。";
+  return `<h3>小${grade}・4月　先生からの志望校推薦</h3><p>出生地・性別・受験資格・入試方式・学力に合う候補です。${guidance}推薦校は選択した場合のみ志望校候補になり、受験校には登録されません。</p>${candidates.length
     ? `<div class="school-list">${cards}</div>`
-    : '<div class="notice">条件を確認できる推薦候補がありません。未確認の通学時間・入試科目・偏差値を使った推薦は行いません。</div>'}<button type="button" onclick="completeTeacherRecommendation()">推薦内容を確認して続ける</button>`;
+    : '<div class="notice">受験資格・入試方式・偏差値を確認できる推薦候補がありません。志望校一覧から条件に合う入試回をご確認ください。</div>'}<button type="button" onclick="completeTeacherRecommendation()">推薦内容を確認して続ける</button>`;
 }
 
 function completeTeacherRecommendation() {
