@@ -1,0 +1,4458 @@
+{
+  "source": "Existing development sample data",
+  "verified": false,
+  "schools": [
+    {
+      "id": 1,
+      "name": "開成中学校",
+      "prefecture": "東京都",
+      "gender": "男子",
+      "legacyLevel": 72,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "1_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "麻布中学校",
+      "prefecture": "東京都",
+      "gender": "男子",
+      "legacyLevel": 68,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "2_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "武蔵中学校",
+      "prefecture": "東京都",
+      "gender": "男子",
+      "legacyLevel": 66,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "3_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "駒場東邦中学校",
+      "prefecture": "東京都",
+      "gender": "男子",
+      "legacyLevel": 67,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "4_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "海城中学校",
+      "prefecture": "東京都",
+      "gender": "男子",
+      "legacyLevel": 66,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "5_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "5_0203_unspecified",
+          "date": "2/3",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "早稲田中学校",
+      "prefecture": "東京都",
+      "gender": "男子",
+      "legacyLevel": 66,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "6_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "6_0203_unspecified",
+          "date": "2/3",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "桜蔭中学校",
+      "prefecture": "東京都",
+      "gender": "女子",
+      "legacyLevel": 70,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "7_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "女子学院中学校",
+      "prefecture": "東京都",
+      "gender": "女子",
+      "legacyLevel": 68,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "8_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "雙葉中学校",
+      "prefecture": "東京都",
+      "gender": "女子",
+      "legacyLevel": 66,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "9_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "豊島岡女子学園中学校",
+      "prefecture": "東京都",
+      "gender": "女子",
+      "legacyLevel": 69,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "10_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "10_0203_unspecified",
+          "date": "2/3",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "10_0204_unspecified",
+          "date": "2/4",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "渋谷教育学園渋谷中学校",
+      "prefecture": "東京都",
+      "gender": "共学",
+      "legacyLevel": 69,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "11_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "11_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "11_0205_unspecified",
+          "date": "2/5",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "広尾学園中学校",
+      "prefecture": "東京都",
+      "gender": "共学",
+      "legacyLevel": 66,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "12_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "12_0201_pm",
+          "date": "2/1",
+          "period": "午後",
+          "periodSource": "confirmed",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "12_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "筑波大学附属駒場中学校",
+      "prefecture": "東京都",
+      "gender": "男子",
+      "legacyLevel": 75,
+      "schoolType": "national",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "13_0203_unspecified",
+          "date": "2/3",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "慶應義塾中等部",
+      "prefecture": "東京都",
+      "gender": "共学",
+      "legacyLevel": 70,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "14_0203_unspecified",
+          "date": "2/3",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "早稲田実業学校中等部",
+      "prefecture": "東京都",
+      "gender": "共学",
+      "legacyLevel": 67,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "15_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "渋谷教育学園幕張中学校",
+      "prefecture": "千葉県",
+      "gender": "共学",
+      "legacyLevel": 72,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "16_0122_unspecified",
+          "date": "1/22",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "16_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "市川中学校",
+      "prefecture": "千葉県",
+      "gender": "共学",
+      "legacyLevel": 67,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "17_0120_unspecified",
+          "date": "1/20",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "17_0204_unspecified",
+          "date": "2/4",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "東邦大学付属東邦中学校",
+      "prefecture": "千葉県",
+      "gender": "共学",
+      "legacyLevel": 65,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "18_0121_unspecified",
+          "date": "1/21",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "18_0203_unspecified",
+          "date": "2/3",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "昭和学院秀英中学校",
+      "prefecture": "千葉県",
+      "gender": "共学",
+      "legacyLevel": 63,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "19_0120_unspecified",
+          "date": "1/20",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "19_0122_unspecified",
+          "date": "1/22",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "浦和明の星女子中学校",
+      "prefecture": "埼玉県",
+      "gender": "女子",
+      "legacyLevel": 67,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "20_0114_unspecified",
+          "date": "1/14",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "20_0204_unspecified",
+          "date": "2/4",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "name": "栄東中学校",
+      "prefecture": "埼玉県",
+      "gender": "共学",
+      "legacyLevel": 66,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "21_0110_unspecified",
+          "date": "1/10",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "21_0111_unspecified",
+          "date": "1/11",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "21_0112_unspecified",
+          "date": "1/12",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "name": "開智中学校",
+      "prefecture": "埼玉県",
+      "gender": "共学",
+      "legacyLevel": 62,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "22_0110_unspecified",
+          "date": "1/10",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "22_0111_unspecified",
+          "date": "1/11",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "22_0112_unspecified",
+          "date": "1/12",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "name": "慶應義塾普通部",
+      "prefecture": "神奈川県",
+      "gender": "男子",
+      "legacyLevel": 68,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "23_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "name": "聖光学院中学校",
+      "prefecture": "神奈川県",
+      "gender": "男子",
+      "legacyLevel": 72,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "24_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "24_0204_unspecified",
+          "date": "2/4",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "name": "栄光学園中学校",
+      "prefecture": "神奈川県",
+      "gender": "男子",
+      "legacyLevel": 68,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "25_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "name": "浅野中学校",
+      "prefecture": "神奈川県",
+      "gender": "男子",
+      "legacyLevel": 66,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "26_0203_unspecified",
+          "date": "2/3",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "name": "フェリス女学院中学校",
+      "prefecture": "神奈川県",
+      "gender": "女子",
+      "legacyLevel": 67,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "27_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "name": "洗足学園中学校",
+      "prefecture": "神奈川県",
+      "gender": "女子",
+      "legacyLevel": 67,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "28_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "28_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "28_0205_unspecified",
+          "date": "2/5",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "name": "慶應義塾湘南藤沢中等部",
+      "prefecture": "神奈川県",
+      "gender": "共学",
+      "legacyLevel": 68,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "29_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "name": "サレジオ学院中学校",
+      "prefecture": "神奈川県",
+      "gender": "男子",
+      "legacyLevel": 63,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "30_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "30_0204_unspecified",
+          "date": "2/4",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "name": "青山学院中等部",
+      "prefecture": "東京都",
+      "gender": "共学",
+      "legacyLevel": 64,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "31_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "name": "学習院中等科",
+      "prefecture": "東京都",
+      "gender": "男子",
+      "legacyLevel": 60,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "32_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "name": "学習院女子中等科",
+      "prefecture": "東京都",
+      "gender": "女子",
+      "legacyLevel": 61,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "33_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "name": "吉祥女子中学校",
+      "prefecture": "東京都",
+      "gender": "女子",
+      "legacyLevel": 63,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "34_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "34_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "34_0203_unspecified",
+          "date": "2/3",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "name": "鷗友学園女子中学校",
+      "prefecture": "東京都",
+      "gender": "女子",
+      "legacyLevel": 62,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "35_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "35_0203_unspecified",
+          "date": "2/3",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "name": "頌栄女子学院中学校",
+      "prefecture": "東京都",
+      "gender": "女子",
+      "legacyLevel": 61,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "36_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "36_0205_unspecified",
+          "date": "2/5",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "name": "白百合学園中学校",
+      "prefecture": "東京都",
+      "gender": "女子",
+      "legacyLevel": 62,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "37_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "name": "東洋英和女学院中学部",
+      "prefecture": "東京都",
+      "gender": "女子",
+      "legacyLevel": 61,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "38_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "38_0203_unspecified",
+          "date": "2/3",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "name": "大妻中学校",
+      "prefecture": "東京都",
+      "gender": "女子",
+      "legacyLevel": 57,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "39_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "39_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "39_0203_unspecified",
+          "date": "2/3",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "name": "共立女子中学校",
+      "prefecture": "東京都",
+      "gender": "女子",
+      "legacyLevel": 56,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "40_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "40_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "40_0203_unspecified",
+          "date": "2/3",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "name": "普連土学園中学校",
+      "prefecture": "東京都",
+      "gender": "女子",
+      "legacyLevel": 57,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "41_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "41_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "41_0204_unspecified",
+          "date": "2/4",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "name": "香蘭女学校中等科",
+      "prefecture": "東京都",
+      "gender": "女子",
+      "legacyLevel": 58,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "42_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "42_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "name": "田園調布学園中等部",
+      "prefecture": "東京都",
+      "gender": "女子",
+      "legacyLevel": 56,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "43_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "43_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "43_0204_unspecified",
+          "date": "2/4",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "name": "東京女学館中学校",
+      "prefecture": "東京都",
+      "gender": "女子",
+      "legacyLevel": 55,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "44_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "44_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "44_0203_unspecified",
+          "date": "2/3",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "name": "三輪田学園中学校",
+      "prefecture": "東京都",
+      "gender": "女子",
+      "legacyLevel": 53,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "45_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "45_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "45_0203_unspecified",
+          "date": "2/3",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "name": "芝中学校",
+      "prefecture": "東京都",
+      "gender": "男子",
+      "legacyLevel": 64,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "46_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "46_0204_unspecified",
+          "date": "2/4",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "name": "本郷中学校",
+      "prefecture": "東京都",
+      "gender": "男子",
+      "legacyLevel": 63,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "47_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "47_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "47_0205_unspecified",
+          "date": "2/5",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "name": "巣鴨中学校",
+      "prefecture": "東京都",
+      "gender": "男子",
+      "legacyLevel": 60,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "48_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "48_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "48_0204_unspecified",
+          "date": "2/4",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "name": "攻玉社中学校",
+      "prefecture": "東京都",
+      "gender": "男子",
+      "legacyLevel": 61,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "49_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "49_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "49_0205_unspecified",
+          "date": "2/5",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "name": "世田谷学園中学校",
+      "prefecture": "東京都",
+      "gender": "男子",
+      "legacyLevel": 59,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "50_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "50_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "50_0204_unspecified",
+          "date": "2/4",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "name": "成城中学校",
+      "prefecture": "東京都",
+      "gender": "男子",
+      "legacyLevel": 56,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "51_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "51_0203_unspecified",
+          "date": "2/3",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "name": "高輪中学校",
+      "prefecture": "東京都",
+      "gender": "男子",
+      "legacyLevel": 56,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "52_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "52_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "52_0204_unspecified",
+          "date": "2/4",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "name": "都市大等々力中学校",
+      "prefecture": "東京都",
+      "gender": "共学",
+      "legacyLevel": 60,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "53_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "53_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "53_0204_unspecified",
+          "date": "2/4",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "name": "東京都市大学付属中学校",
+      "prefecture": "東京都",
+      "gender": "男子",
+      "legacyLevel": 61,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "54_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "54_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "54_0204_unspecified",
+          "date": "2/4",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "name": "芝浦工業大学附属中学校",
+      "prefecture": "東京都",
+      "gender": "共学",
+      "legacyLevel": 56,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "55_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "55_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "name": "広尾学園小石川中学校",
+      "prefecture": "東京都",
+      "gender": "共学",
+      "legacyLevel": 63,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "56_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "56_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "56_0203_unspecified",
+          "date": "2/3",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "name": "三田国際科学学園中学校",
+      "prefecture": "東京都",
+      "gender": "共学",
+      "legacyLevel": 62,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "57_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "57_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "57_0204_unspecified",
+          "date": "2/4",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "name": "かえつ有明中学校",
+      "prefecture": "東京都",
+      "gender": "共学",
+      "legacyLevel": 54,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "58_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "58_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "58_0203_unspecified",
+          "date": "2/3",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "name": "安田学園中学校",
+      "prefecture": "東京都",
+      "gender": "共学",
+      "legacyLevel": 52,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "59_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "59_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "59_0204_unspecified",
+          "date": "2/4",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "name": "順天中学校",
+      "prefecture": "東京都",
+      "gender": "共学",
+      "legacyLevel": 53,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "60_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "60_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "name": "成蹊中学校",
+      "prefecture": "東京都",
+      "gender": "共学",
+      "legacyLevel": 57,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "61_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "61_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "name": "明大明治中学校",
+      "prefecture": "東京都",
+      "gender": "共学",
+      "legacyLevel": 62,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "62_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "62_0203_unspecified",
+          "date": "2/3",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "name": "中央大学附属中学校",
+      "prefecture": "東京都",
+      "gender": "共学",
+      "legacyLevel": 60,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "63_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "63_0204_unspecified",
+          "date": "2/4",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "name": "法政大学中学校",
+      "prefecture": "東京都",
+      "gender": "共学",
+      "legacyLevel": 59,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "64_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "64_0203_unspecified",
+          "date": "2/3",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "name": "筑波大学附属中学校",
+      "prefecture": "東京都",
+      "gender": "共学",
+      "legacyLevel": 67,
+      "schoolType": "national",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "65_0203_unspecified",
+          "date": "2/3",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "name": "専修大学松戸中学校",
+      "prefecture": "千葉県",
+      "gender": "共学",
+      "legacyLevel": 59,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "66_0120_unspecified",
+          "date": "1/20",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "66_0126_unspecified",
+          "date": "1/26",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "66_0203_unspecified",
+          "date": "2/3",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "name": "芝浦工業大学柏中学校",
+      "prefecture": "千葉県",
+      "gender": "共学",
+      "legacyLevel": 58,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "67_0123_unspecified",
+          "date": "1/23",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "67_0127_unspecified",
+          "date": "1/27",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "name": "麗澤中学校",
+      "prefecture": "千葉県",
+      "gender": "共学",
+      "legacyLevel": 52,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "68_0121_unspecified",
+          "date": "1/21",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "68_0125_unspecified",
+          "date": "1/25",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "name": "国府台女子学院中学部",
+      "prefecture": "千葉県",
+      "gender": "女子",
+      "legacyLevel": 55,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "69_0121_unspecified",
+          "date": "1/21",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "69_0205_unspecified",
+          "date": "2/5",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "name": "千葉日本大学第一中学校",
+      "prefecture": "千葉県",
+      "gender": "共学",
+      "legacyLevel": 50,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "70_0121_unspecified",
+          "date": "1/21",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "70_0126_unspecified",
+          "date": "1/26",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "name": "八千代松陰中学校",
+      "prefecture": "千葉県",
+      "gender": "共学",
+      "legacyLevel": 48,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "71_0120_unspecified",
+          "date": "1/20",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "71_0126_unspecified",
+          "date": "1/26",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "name": "昭和学院中学校",
+      "prefecture": "千葉県",
+      "gender": "共学",
+      "legacyLevel": 47,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "72_0120_unspecified",
+          "date": "1/20",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "72_0124_unspecified",
+          "date": "1/24",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "name": "二松学舎大学附属柏中学校",
+      "prefecture": "千葉県",
+      "gender": "共学",
+      "legacyLevel": 47,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "73_0120_unspecified",
+          "date": "1/20",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "73_0125_unspecified",
+          "date": "1/25",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "name": "光英VERITAS中学校",
+      "prefecture": "千葉県",
+      "gender": "共学",
+      "legacyLevel": 48,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "74_0120_unspecified",
+          "date": "1/20",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "74_0125_unspecified",
+          "date": "1/25",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "name": "千葉明徳中学校",
+      "prefecture": "千葉県",
+      "gender": "共学",
+      "legacyLevel": 45,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "75_0120_unspecified",
+          "date": "1/20",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "75_0125_unspecified",
+          "date": "1/25",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "name": "淑徳与野中学校",
+      "prefecture": "埼玉県",
+      "gender": "女子",
+      "legacyLevel": 61,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "76_0113_unspecified",
+          "date": "1/13",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "76_0114_unspecified",
+          "date": "1/14",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "76_0126_unspecified",
+          "date": "1/26",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "name": "大宮開成中学校",
+      "prefecture": "埼玉県",
+      "gender": "共学",
+      "legacyLevel": 58,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "77_0110_unspecified",
+          "date": "1/10",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "77_0112_unspecified",
+          "date": "1/12",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "77_0114_unspecified",
+          "date": "1/14",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "name": "開智所沢中等教育学校",
+      "prefecture": "埼玉県",
+      "gender": "共学",
+      "legacyLevel": 58,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "78_0110_unspecified",
+          "date": "1/10",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "78_0112_unspecified",
+          "date": "1/12",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "78_0115_unspecified",
+          "date": "1/15",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "name": "立教新座中学校",
+      "prefecture": "埼玉県",
+      "gender": "男子",
+      "legacyLevel": 61,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "79_0125_unspecified",
+          "date": "1/25",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "79_0203_unspecified",
+          "date": "2/3",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "name": "青山学院大学系属浦和ルーテル学院中学校",
+      "prefecture": "埼玉県",
+      "gender": "共学",
+      "legacyLevel": 51,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "80_0110_unspecified",
+          "date": "1/10",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "80_0112_unspecified",
+          "date": "1/12",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "name": "埼玉栄中学校",
+      "prefecture": "埼玉県",
+      "gender": "共学",
+      "legacyLevel": 49,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "81_0110_unspecified",
+          "date": "1/10",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "81_0111_unspecified",
+          "date": "1/11",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "81_0112_unspecified",
+          "date": "1/12",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "name": "城北埼玉中学校",
+      "prefecture": "埼玉県",
+      "gender": "男子",
+      "legacyLevel": 52,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "82_0110_unspecified",
+          "date": "1/10",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "82_0112_unspecified",
+          "date": "1/12",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "name": "西武学園文理中学校",
+      "prefecture": "埼玉県",
+      "gender": "共学",
+      "legacyLevel": 51,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "83_0110_unspecified",
+          "date": "1/10",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "83_0112_unspecified",
+          "date": "1/12",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "name": "昌平中学校",
+      "prefecture": "埼玉県",
+      "gender": "共学",
+      "legacyLevel": 49,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "84_0110_unspecified",
+          "date": "1/10",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "84_0112_unspecified",
+          "date": "1/12",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "name": "星野学園中学校",
+      "prefecture": "埼玉県",
+      "gender": "共学",
+      "legacyLevel": 50,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "85_0110_unspecified",
+          "date": "1/10",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "85_0112_unspecified",
+          "date": "1/12",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "name": "逗子開成中学校",
+      "prefecture": "神奈川県",
+      "gender": "男子",
+      "legacyLevel": 62,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "86_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "86_0203_unspecified",
+          "date": "2/3",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "86_0205_unspecified",
+          "date": "2/5",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "name": "鎌倉学園中学校",
+      "prefecture": "神奈川県",
+      "gender": "男子",
+      "legacyLevel": 59,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "87_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "87_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "87_0204_unspecified",
+          "date": "2/4",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "name": "中央大学附属横浜中学校",
+      "prefecture": "神奈川県",
+      "gender": "共学",
+      "legacyLevel": 61,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "88_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "88_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "name": "法政大学第二中学校",
+      "prefecture": "神奈川県",
+      "gender": "共学",
+      "legacyLevel": 61,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "89_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "89_0204_unspecified",
+          "date": "2/4",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "name": "日本大学中学校",
+      "prefecture": "神奈川県",
+      "gender": "共学",
+      "legacyLevel": 53,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "90_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "90_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "90_0204_unspecified",
+          "date": "2/4",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "name": "神奈川大学附属中学校",
+      "prefecture": "神奈川県",
+      "gender": "共学",
+      "legacyLevel": 58,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "91_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "91_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "91_0204_unspecified",
+          "date": "2/4",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "name": "山手学院中学校",
+      "prefecture": "神奈川県",
+      "gender": "共学",
+      "legacyLevel": 56,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "92_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "92_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "92_0204_unspecified",
+          "date": "2/4",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "name": "鎌倉女学院中学校",
+      "prefecture": "神奈川県",
+      "gender": "女子",
+      "legacyLevel": 57,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "93_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "93_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "93_0203_unspecified",
+          "date": "2/3",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "name": "横浜雙葉中学校",
+      "prefecture": "神奈川県",
+      "gender": "女子",
+      "legacyLevel": 59,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "94_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "94_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "name": "横浜共立学園中学校",
+      "prefecture": "神奈川県",
+      "gender": "女子",
+      "legacyLevel": 58,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "95_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "95_0203_unspecified",
+          "date": "2/3",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "name": "湘南白百合学園中学校",
+      "prefecture": "神奈川県",
+      "gender": "女子",
+      "legacyLevel": 55,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "96_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "96_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "name": "公文国際学園中等部",
+      "prefecture": "神奈川県",
+      "gender": "共学",
+      "legacyLevel": 57,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "97_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "97_0203_unspecified",
+          "date": "2/3",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "name": "森村学園中等部",
+      "prefecture": "神奈川県",
+      "gender": "共学",
+      "legacyLevel": 55,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "98_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "98_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "98_0204_unspecified",
+          "date": "2/4",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "name": "桐蔭学園中等教育学校",
+      "prefecture": "神奈川県",
+      "gender": "共学",
+      "legacyLevel": 54,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "99_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "99_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "99_0204_unspecified",
+          "date": "2/4",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "name": "関東学院中学校",
+      "prefecture": "神奈川県",
+      "gender": "共学",
+      "legacyLevel": 51,
+      "schoolType": "private",
+      "eligibility": {
+        "type": "none",
+        "verified": true
+      },
+      "examSessions": [
+        {
+          "id": "100_0201_unspecified",
+          "date": "2/1",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "100_0202_unspecified",
+          "date": "2/2",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        },
+        {
+          "id": "100_0204_unspecified",
+          "date": "2/4",
+          "period": "午前",
+          "periodSource": "defaulted",
+          "examName": null,
+          "examType": null,
+          "subjects": null,
+          "yotsuya50": null,
+          "yotsuya80": null,
+          "dataYear": null,
+          "source": null,
+          "verified": false
+        }
+      ]
+    }
+  ]
+}
