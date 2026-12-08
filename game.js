@@ -247,7 +247,20 @@ const AREA_ADJACENCY = {
   chiba: { east: ["west", "south"], west: ["east", "south"], south: ["east", "west"] }
 };
 const CROSS_PREFECTURE_AREA_ADJACENCY = {
-  tokyo: { east: { chiba: ["west"] } },
+  tokyo: {
+    east: { kanagawa: ["east"], saitama: ["south"], chiba: ["west"] },
+    center: { kanagawa: ["east"], saitama: ["south"] },
+    west: { kanagawa: ["east"], saitama: ["south"] },
+    "tama-north": { saitama: ["south"] },
+    "tama-south": { kanagawa: ["west"], saitama: ["south"] }
+  },
+  kanagawa: {
+    east: { tokyo: ["west", "center", "east"] },
+    west: { tokyo: ["tama-south"] }
+  },
+  saitama: {
+    south: { tokyo: ["west", "center", "east", "tama-north", "tama-south"] }
+  },
   chiba: { west: { tokyo: ["east"] } }
 };
 const THINKING_EVENTS = {
@@ -2508,16 +2521,14 @@ function renderSchools(listId, searchId) {
     (schoolType === "all" || school.schoolType === schoolType ||
       (schoolType === "public" && school.schoolType === "public_integrated"))
   );
-  const birthplacePrefRows = allRows.filter(({ school }) => school.pref === state.birthplace?.prefecture);
-  const eligibilityRows = birthplacePrefRows.filter(({ school, session }) =>
+  const birthplaceAreaRows = allRows.filter(({ school, session }) =>
+    matchesBirthplaceAndSchoolArea(school, session)
+  );
+  const eligibilityRows = birthplaceAreaRows.filter(({ school, session }) =>
     matchesSchoolEligibility(getSessionEligibilityRule(school, session), state.birthplace, school, session)
   );
   const genderRows = eligibilityRows.filter(({ school }) => genderCanAttend(school));
-  const areaRows = genderRows.filter(({ school, session }) =>
-    matchesSchoolEligibility(getSessionEligibilityRule(school, session), state.birthplace, school, session) &&
-    matchesBirthplaceAndSchoolArea(school, session)
-  );
-  const kindRows = areaRows.filter(({ session }) => examKindFilter === "all" || session.examKind === examKindFilter);
+  const kindRows = genderRows.filter(({ session }) => examKindFilter === "all" || session.examKind === examKindFilter);
   const dateSelect = $(`${prefix}DateFilter`);
   if (dateSelect) {
     const availableDates = [...new Set(kindRows.map(({ session }) => session.date)
@@ -2554,10 +2565,9 @@ function renderSchools(listId, searchId) {
     console.info("学校一覧の絞り込み状況", {
       originalRecords: allRows.length,
       searchAndUserFilters: searchedSchools.reduce((total, school) => total + school.examSessions.length, 0),
-      birthplacePrefecture: birthplacePrefRows.length,
+      birthplaceAreaPassed: birthplaceAreaRows.length,
       eligibilityPassed: eligibilityRows.length,
       genderPassed: genderRows.length,
-      areaPassed: areaRows.length,
       examKindPassed: kindRows.length,
       displayed: targetEntries.length
     });

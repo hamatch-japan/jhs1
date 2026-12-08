@@ -201,9 +201,41 @@
       .chart-dialog-header button{padding:6px 10px;font-size:11px}
       .chart-dialog-content .chart-container{min-height:0}
     }
+    .brand p,.pill,.step,.field label,.small,.notice,.stat small,.meter small,.school p,.scoreline,
+    .subject-card b,.subject-card small,.target-item,.route-item p,.badge,.footer,
+    .header-target small,.latest-subject span,.latest-group-summary,.exam-progress span{font-size:14px}
+    .school-points{font-size:13px!important}.school-meta{font-size:13px!important}.tag{font-size:12px}
+    .school-actions button,.study-bottom-header button,.chart-dialog-header button,
+    .event-choice button,.date-menu button{font-size:14px}
+    #phase-study .study-header .small{font-size:12px}
+    #phase-study .header-target small{font-size:11px}
+    #phase-study #studyProfile{font-size:12px;line-height:1.35}
+    #phase-study .stat small{font-size:11px;white-space:normal}
+    #phase-study .meter small{font-size:11px}
+    #phase-study .meter strong{font-size:12px}
+    #phase-study .event-card p{font-size:13px;line-height:1.45}
+    #phase-study .event-choice button{font-size:13px;line-height:1.3}
+    @media(max-width:760px){
+      .wrap:has(#phase-study:not(.hide)) .pill{font-size:11px}
+      .wrap:has(#phase-study:not(.hide)) .step{font-size:11px}
+      #phase-study .stat small,#phase-study .meter small{font-size:11px}
+      #phase-study>.grid>.panel h2{font-size:13px}
+      .study-bottom-header button{font-size:12px}
+      .latest-subject span{font-size:11px}
+      .latest-group-summary{font-size:12px}
+      #phase-study>.study-more{font-size:12px}
+    }
+    @media(max-height:650px){
+      #phase-study .event-card p{font-size:12px;line-height:1.35}
+      #phase-study .event-card p,#phase-study .event-card .notice{
+        display:block;-webkit-line-clamp:unset;overflow:visible
+      }
+      #phase-study .event-card .notice{font-size:12px}
+      #phase-study .event-choice button{font-size:12px}
+    }
   </style>
   <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
-  <script defer src="game.js?v=20261207-1621"></script>
+  <script defer src="game.js?v=20261208-1616"></script>
 </head>
 <body>
   <main class="wrap">
